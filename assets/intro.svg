@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Software team of a concrete company. We build both."><style>
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace} .s{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:14 240;animation:flow 5s linear infinite}
+.blink{animation:blink 1.2s steps(1) infinite}
+@keyframes flow{to{stroke-dashoffset:-254}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.flow,.blink{animation:none}}
+</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs><rect width="1200" height="190" rx="18" fill="#0B0C0E"/><rect width="1200" height="190" rx="18" fill="url(#g)"/><rect x="40" y="30" width="1120" height="130" rx="12" fill="#13151A" stroke="#2A2E36"/><text x="70" y="82" class="m" font-size="24" fill="#A7ADB8" >$ whoami</text><text x="70" y="128" class="m" font-size="30" fill="#E5B413" >&gt; Software team of a concrete company. We build both.</text><rect class="blink" x="955" y="104" width="15" height="30" fill="#F5F5F2"/></svg>
